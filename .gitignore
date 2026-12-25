@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+dataset/*
+!dataset/train_images/
+!dataset/train_images/.gitkeep
+models/*.pth
+outputs/*
