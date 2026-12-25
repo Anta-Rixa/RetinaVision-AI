@@ -348,12 +348,6 @@ RetinaVision-AI/
 
 ---
 
-## 📝 License
-
-See repository license configuration (add `LICENSE` if publishing under MIT).
-
----
-
 ## 🙏 Acknowledgments
 
 - Machine Learning UAP coursework and lab resources.
@@ -373,6 +367,13 @@ See repository license configuration (add `LICENSE` if publishing under MIT).
   <h3>⭐ Star this repository if you found it helpful!</h3>
   <p>Made for the Machine Learning Final Project (UAP).</p>
 </div>
+
+---
+
+## 📄 License
+Distributed under the MIT License. See [`LICENSE`](LICENSE) for details.
+
+The underlying retinal fundus dataset remains subject to its original source and licensing terms.
 
 ---
 
